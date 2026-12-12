@@ -1,0 +1,4 @@
+mcp-authd
+dist/
+.worktrees/
+*.out
